@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-cake",
+      "description": "Indulge in Dakingo's Decadent Chocolate Delight",
+      "imageUrl": "https://picsum.photos/seed/cake-hero/1200/800",
+      "imageHint": "chocolate raspberry cake top-down"
+    },
+    {
+      "id": "flavor-vanilla",
+      "description": "Vanilla Bean Flavor",
+      "imageUrl": "https://picsum.photos/seed/vanilla/400/400",
+      "imageHint": "vanilla cupcake"
+    },
+    {
+      "id": "flavor-strawberry",
+      "description": "Strawberry Flavor",
+      "imageUrl": "https://picsum.photos/seed/strawberry/400/400",
+      "imageHint": "strawberry cake"
+    },
+    {
+      "id": "flavor-caramel",
+      "description": "Salted Caramel Flavor",
+      "imageUrl": "https://picsum.photos/seed/caramel/400/400",
+      "imageHint": "caramel cake"
+    },
+    {
+      "id": "seasonal-special",
+      "description": "Spring Lemon Lavender Cake",
+      "imageUrl": "https://picsum.photos/seed/seasonal/800/800",
+      "imageHint": "lemon lavender cake"
+    }
+  ]
 }
